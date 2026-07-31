@@ -13,7 +13,7 @@ Notebook 同时比较 SVR、Random Forest、XGBoost 和人工神经网络（ANN�
 .
 ├── code/
 │   └── ti_fe_o_model_training.ipynb
-└── result/
+└── data/
     ├── ti_fe_o_augmented_training_dataset.xlsx
     └── ti_fe_o_augmented_test_dataset.xlsx
 ```
@@ -34,7 +34,7 @@ pip install numpy pandas scipy scikit-learn xgboost tensorflow openpyxl jupyter
 1. 打开 `code/ti_fe_o_model_training.ipynb`。
 2. 确保两个 Excel 数据文件位于 Notebook 的当前工作目录中。
 
-当前数据文件位于 `result/`，如果从 `code/` 目录运行 Notebook，请将 Notebook 第一段代码中的路径改为：
+当前数据文件位于 `data/`，如果从 `code/` 目录运行 Notebook，请将 Notebook 第一段代码中的路径改为：
 
 ```python
 TRAIN_FILE = Path("../result/ti_fe_o_augmented_training_dataset.xlsx")
